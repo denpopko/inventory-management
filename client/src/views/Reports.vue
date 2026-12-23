@@ -374,6 +374,7 @@ export default {
   justify-content: space-around;
   height: 250px;
   gap: 0.5rem;
+  overflow-x: auto;
 }
 
 .bar-wrapper {

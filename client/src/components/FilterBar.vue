@@ -122,8 +122,10 @@ export default {
 .filters-grid {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.5rem 1rem;
   flex: 1;
+  flex-wrap: wrap; /* the content area shrinks with the sidebar; wrap instead of overflowing */
+  min-width: 0;
 }
 
 .filter-group {
